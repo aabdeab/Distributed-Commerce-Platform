@@ -1,0 +1,21 @@
+version: 2
+updates:
+  - package-ecosystem: gradle
+    directory: "/"
+    schedule:
+      interval: weekly
+
+  - package-ecosystem: docker
+    directories:
+      - "/Infrastructure/EurekaServer"
+      - "/microservices/CartService"
+      - "/microservices/OrderService"
+      - "/microservices/PaymentService"
+      - "/microservices/inventoryService"
+    schedule:
+      interval: weekly
+
+  - package-ecosystem: docker-compose
+    directory: "/"
+    schedule:
+      interval: weekly
